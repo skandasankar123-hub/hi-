@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nocturne Review</title>
+  <meta name="description" content="Nocturne Review is a dark editorial blog where essays, criticism, and mood-driven storytelling unfold like a cinematic reading experience.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-home">
+  <div class="grain"></div>
+  <div class="page-wash" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a class="nav-mark nav-link" href="index.html" data-cursor="lg">Nocturne Review</a>
+      <div class="nav-links">
+        <a class="nav-link" href="index.html#posts" data-cursor="lg">Writing</a>
+        <a class="nav-link" href="about.html" data-transition="sweep" data-cursor="lg">About</a>
+        <a class="nav-link" href="rss.xml" data-cursor="lg">RSS</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" data-reveal="hero">
+      <div class="hero-backdrop"></div>
+      <p class="eyebrow">Issue 07 / Spring 2026</p>
+      <h1 class="hero-title split-title" data-title="Nocturne Review" aria-label="Nocturne Review">Nocturne Review</h1>
+      <div class="hero-tagline" aria-live="polite">
+        <span class="tagline-prefix">Reading as</span>
+        <span class="typewriter" data-phrases='["a midnight premiere","a room with the lights lowered","an argument worth dressing for"]'></span>
+      </div>
+      <p class="hero-copy">
+        Essays, dispatches, and visual criticism for people who still believe a website can alter the temperature of a room.
+      </p>
+    </section>
+
+    <section class="posts-section" id="posts" data-reveal="section">
+      <div class="section-heading">
+        <p class="section-kicker">Latest Writing</p>
+        <h2 class="section-title">Fragments, criticism, and afterimages</h2>
+      </div>
+      <div class="post-grid" id="post-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-reveal="section">
+    <p>Edited in the dark. Published for the glow.</p>
+  </footer>
+
+  <script src="animations.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+  <channel>
+    <title>Nocturne Review</title>
+    <link>https://example.com/</link>
+    <description>A dark editorial journal for essays, criticism, and visual notes.</description>
+    <language>en-us</language>
+    <item>
+      <title>The Velvet Lag of Late-Night Interfaces</title>
+      <link>https://example.com/post-template.html?post=velvet-lag</link>
+      <description>On digital luxury, slowness, and the theatrical timing of interfaces.</description>
+      <pubDate>Fri, 24 Apr 2026 09:00:00 GMT</pubDate>
+      <guid>https://example.com/post-template.html?post=velvet-lag</guid>
+    </item>
+    <item>
+      <title>A Room Tone for the Endless Feed</title>
+      <link>https://example.com/post-template.html?post=room-tone</link>
+      <description>How designers compose silence inside noisy systems.</description>
+      <pubDate>Fri, 17 Apr 2026 09:00:00 GMT</pubDate>
+      <guid>https://example.com/post-template.html?post=room-tone</guid>
+    </item>
+    <item>
+      <title>Notes on Styling a Thought Until It Starts to Glow</title>
+      <link>https://example.com/post-template.html?post=styling-a-thought</link>
+      <description>An essay on typography, ornament, and the ethics of restraint.</description>
+      <pubDate>Fri, 10 Apr 2026 09:00:00 GMT</pubDate>
+      <guid>https://example.com/post-template.html?post=styling-a-thought</guid>
+    </item>
+  </channel>
+</rss>

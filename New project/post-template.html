@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nocturne Review</title>
+  <meta name="description" content="A richly typographic post experience for Nocturne Review.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-post">
+  <div class="grain"></div>
+  <div class="page-wash" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="reading-progress" aria-hidden="true"><span id="reading-progress-bar"></span></div>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a class="nav-mark nav-link" href="index.html" data-transition="sweep" data-cursor="lg">Nocturne Review</a>
+      <div class="nav-links">
+        <a class="nav-link" href="index.html#posts" data-transition="sweep" data-cursor="lg">Writing</a>
+        <a class="nav-link" href="about.html" data-transition="sweep" data-cursor="lg">About</a>
+        <a class="nav-link" href="rss.xml" data-cursor="lg">RSS</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="post-main">
+    <article class="post-article" id="post-article">
+      <header class="post-header" data-reveal="section">
+        <p class="post-meta-line">
+          <span id="post-category">Essay</span>
+          <span class="meta-divider"></span>
+          <time id="post-date">April 24, 2026</time>
+          <span class="meta-divider"></span>
+          <span id="post-reading-time">6 min read</span>
+        </p>
+        <h1 class="post-title" id="post-title">Post title</h1>
+        <p class="post-subtitle" id="post-subtitle">Post subtitle</p>
+      </header>
+
+      <div class="post-layout">
+        <div class="post-body" id="post-body"></div>
+        <aside class="post-sidebar" id="post-sidebar"></aside>
+      </div>
+
+      <footer class="author-card" data-reveal="section">
+        <p class="section-kicker">Author</p>
+        <h2 id="author-name">Editorial Desk</h2>
+        <p id="author-bio">
+          Writing from the edge where criticism, style, and atmosphere start to look like the same discipline.
+        </p>
+      </footer>
+    </article>
+  </main>
+
+  <script src="animations.js"></script>
+</body>
+</html>
